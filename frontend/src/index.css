@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0ee25d;
+  --color-surface: #f0f2f1;
+  --color-ink: #3a3136;
+  /* tonalidades harmônicas derivadas da paleta Semear */
+  --color-primary-50: #e8fdf1;
+  --color-primary-100: #c9fbe0;
+  --color-primary-200: #a5f7cd;
+  --color-surface-alt: #e9f4ee;
+  /* acentos infantis e alegres */
+  --color-accent-yellow: #ffe89a;
+  --color-accent-blue: #a8dcff;
+  --color-accent-rose: #ffd1dc;
+  --color-accent-lilac: #e3d0ff;
+}
+
+:root {
+  color: #3a3136;
+  background: #f0f2f1;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: #f0f2f1;
+  color: #3a3136;
+  font-family: Poppins, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.heading {
+  font-family: Fredoka, Poppins, ui-sans-serif, system-ui;
+}
+
+.script {
+  font-family: 'Dancing Script', cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
